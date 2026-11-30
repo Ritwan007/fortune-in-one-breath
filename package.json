@@ -1,0 +1,8 @@
+{
+  "name": "fortune-in-one-breath",
+  "version": "1.0.0",
+  "description": "One-sentence fortune cookie wisdom for a human living in 2026. make.fun entry.",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT"
+}
